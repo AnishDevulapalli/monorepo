@@ -1,0 +1,36 @@
+{
+    "node_name": "ONBOARDING",
+    "busses": {
+        "CCAN": {
+            "peripheral": "FDCAN1",
+            "tx": [
+                {
+                    "message_name": "heartbeat_onboarding",
+                    "description": "Onboarding heartbeat message",
+                    "signals": [
+                        {
+                            "signal_name": "blink_count",
+                            "description": "LED blink counter",
+                            "data_type": "uint16_t"
+                        },
+                        {
+                            "signal_name": "anish_favorite_number",
+                            "description": "Anish's favorite number",
+                            "data_type": "uint16_t"
+                        }
+                    ],
+                    "period_ms": 200,
+                    "priority": 1
+                }
+            ],
+            "rx": [
+                {
+                    "message_name": "daq_onboarding_cmd"
+                }
+            ]
+        }
+    },
+    "fault_library_enabled": false,
+    "generate_fault_messages": false,
+    "faults": []
+}

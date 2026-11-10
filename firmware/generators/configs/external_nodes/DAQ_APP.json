@@ -33,11 +33,23 @@
             ],
             "period_ms": 500,
             "priority": 3
+        },
+        {
+            "message_name": "daq_onboarding_cmd",
+            "signals": [
+                {
+                    "signal_name": "on_amount",
+                    "data_type": "uint16_t",
+                    "unit": "ms"
+                }
+            ],
+            "period_ms": 500,
+            "priority": 3
         }
     ],
     "rx": [
         {
-            "message_name": "elcon_status"
+            "message_name": "heartbeat_onboarding"
         },
         {
             "message_name": "charging_telemetry"
