@@ -1,0 +1,5 @@
+<map id="firmware/common/can_library/can_codec.h" name="firmware/common/can_library/can_codec.h">
+<area shape="rect" id="Node000001" title="Force&#45;inlined helpers for generated CAN signal packing and unpacking." alt="" coords="12,5,161,46"/>
+<area shape="rect" id="Node000002" href="$can__codec__test__shim_8c.html" title=" " alt="" coords="5,94,168,150"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,61,89,93,84,93,84,61"/>
+</map>

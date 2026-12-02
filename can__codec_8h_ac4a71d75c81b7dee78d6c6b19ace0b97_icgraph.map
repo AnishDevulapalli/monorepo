@@ -1,0 +1,7 @@
+<map id="CAN_pack_raw_signal" name="CAN_pack_raw_signal">
+<area shape="rect" id="Node000001" title=" " alt="" coords="338,5,491,31"/>
+<area shape="rect" id="Node000002" href="$can__codec__test__shim_8c.html#a775a4e03acaaf43dbe051c55c66d637b" title=" " alt="" coords="108,5,290,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="322,21,291,21,291,16,322,16"/>
+<area shape="rect" id="Node000003" href="$can__codec__test_8cpp.html#a615450a2f95e403b6d1ba6906e54d8d8" title=" " alt="" coords="5,5,60,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="92,21,60,21,60,16,92,16"/>
+</map>

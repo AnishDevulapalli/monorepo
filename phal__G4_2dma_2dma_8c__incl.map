@@ -1,0 +1,15 @@
+<map id="firmware/common/phal_G4/dma/dma.c" name="firmware/common/phal_G4/dma/dma.c">
+<area shape="rect" id="Node000001" title="G4 DMA Peripheral public API implementation." alt="" coords="30,5,182,46"/>
+<area shape="rect" id="Node000002" href="$phal__G4_2dma_2dma_8h.html" title="G4 DMA Peripheral public API implementation." alt="" coords="38,168,175,193"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,48,77,81,73,100,74,119,91,154,86,156,69,120,67,100,72,79,89,45"/>
+<area shape="rect" id="Node000006" href="$dma__priv_8h.html" title="G4 DMA Peripheral private/register level implementation." alt="" coords="84,94,249,120"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="123,45,150,80,146,83,119,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,241,69,267"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="97,195,61,232,57,228,93,192"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="115,315,223,341"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="111,193,120,227,134,266,154,301,149,304,129,268,115,228,106,194"/>
+<area shape="rect" id="Node000005" href="$dma__wiring_8h.html" title="G4 DMA Peripheral wiring configuration and definitions." alt="" coords="144,241,322,267"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="129,192,200,231,197,236,127,196"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="224,269,192,305,188,302,220,265"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="158,122,128,157,124,154,154,118"/>
+</map>

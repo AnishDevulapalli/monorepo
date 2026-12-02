@@ -1,0 +1,9 @@
+<map id="firmware/common/can_library/can_common.h" name="firmware/common/can_library/can_common.h">
+<area shape="rect" id="Node000001" title="Common functions and data structures used in every node in the CAN library." alt="" coords="180,5,334,46"/>
+<area shape="rect" id="Node000002" href="$can__init_8c.html" title="CAN library initialization, IRQ setup, and filter setup." alt="" coords="5,94,155,150"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,56,132,96,130,91,206,51"/>
+<area shape="rect" id="Node000003" href="$can__rx_8c.html" title="Common CAN RX queue, task, and callback handling." alt="" coords="179,102,336,142"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="260,62,260,101,255,101,255,62"/>
+<area shape="rect" id="Node000004" href="$can__tx_8c.html" title="Common CAN TX queue, task, and callback handling." alt="" coords="360,102,517,142"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="310,51,402,99,399,103,307,56"/>
+</map>

@@ -1,0 +1,39 @@
+<map id="firmware/source/dashboard/lap_timer/lap_timer.c" name="firmware/source/dashboard/lap_timer/lap_timer.c">
+<area shape="rect" id="Node000001" title="DASHBOARD lap timer task implementations." alt="" coords="344,5,521,46"/>
+<area shape="rect" id="Node000002" href="$lap__timer_8h.html" title="DASHBOARD lap timer task implementations." alt="" coords="285,102,369,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="410,49,355,94,351,90,407,44"/>
+<area shape="rect" id="Node000004" href="$geodetic_8h.html" title="Geodetic coordinate utility header." alt="" coords="261,190,369,216"/>
+<area shape="poly" id="edge14_Node000001_Node000004" title=" " alt="" coords="428,47,410,89,384,136,343,181,339,178,379,133,405,87,423,45"/>
+<area shape="rect" id="Node000006" href="$vector2_8h.html" title="2D vector types and operations." alt="" coords="381,279,483,304"/>
+<area shape="poly" id="edge21_Node000001_Node000006" title=" " alt="" coords="435,46,435,264,430,264,430,46"/>
+<area shape="rect" id="Node000009" href="$faults__common_8h.html" title="Event&#45;based FIDR system." alt="" coords="137,94,260,135"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="380,49,267,91,265,86,378,44"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="663,94,807,135"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="502,44,653,87,651,92,500,49"/>
+<area shape="rect" id="Node000012" href="$geometry_8h.html" title="Planar computational geometry utility header." alt="" coords="527,102,639,127"/>
+<area shape="poly" id="edge15_Node000001_Node000012" title=" " alt="" coords="468,44,550,91,547,96,465,49"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="174,190,237,216"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="312,130,236,183,233,179,308,125"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="328,128,321,175,316,175,323,127"/>
+<area shape="poly" id="edge9_Node000002_Node000006" title=" " alt="" coords="340,126,384,181,407,224,424,263,420,265,402,226,379,184,336,129"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="363,360,424,386"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="323,215,384,345,379,347,318,217"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="333,214,405,267,402,271,330,218"/>
+<area shape="rect" id="Node000007" href="$dearunits_8h.html" title="Auto&#45;generated unit types and conversion functions." alt="" coords="171,271,306,312"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="306,218,268,262,264,258,302,215"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="429,306,409,347,404,345,424,304"/>
+<area shape="rect" id="Node000008" href="$dearunits__priv_8h.html" title="Implementation details of dearunits.h; do not include directly." alt="" coords="178,360,300,386"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="242,312,242,344,236,344,236,312"/>
+<area shape="poly" id="edge11_Node000009_Node000003" title=" " alt="" coords="203,135,206,175,201,175,198,135"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="5,183,150,223"/>
+<area shape="poly" id="edge12_Node000009_Node000010" title=" " alt="" coords="173,137,119,176,116,171,170,133"/>
+<area shape="poly" id="edge18_Node000012_Node000006" title=" " alt="" coords="574,129,454,269,450,265,570,126"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="546,190,620,216"/>
+<area shape="poly" id="edge16_Node000012_Node000013" title=" " alt="" coords="586,128,586,174,580,174,580,128"/>
+<area shape="rect" id="Node000014" href="$abs_8h.html" title="Absolute value functions utility header." alt="" coords="644,190,724,216"/>
+<area shape="poly" id="edge17_Node000012_Node000014" title=" " alt="" coords="599,126,661,178,657,182,595,130"/>
+<area shape="rect" id="Node000015" href="$max_8h.html" title="Maximum value functions utility header." alt="" coords="748,190,831,216"/>
+<area shape="poly" id="edge19_Node000012_Node000015" title=" " alt="" coords="613,125,748,181,746,186,611,130"/>
+<area shape="rect" id="Node000016" href="$min_8h.html" title="Minimum value functions utility header." alt="" coords="855,190,935,216"/>
+<area shape="poly" id="edge20_Node000012_Node000016" title=" " alt="" coords="626,125,651,132,748,155,844,180,850,182,848,187,842,185,747,160,650,137,625,130"/>
+</map>

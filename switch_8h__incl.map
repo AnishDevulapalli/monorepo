@@ -1,0 +1,13 @@
+<map id="firmware/source/pdu/power/switch.h" name="firmware/source/pdu/power/switch.h">
+<area shape="rect" id="Node000001" title="switch mappings and control code" alt="" coords="140,5,279,46"/>
+<area shape="rect" id="Node000002" href="$phal__G4_2gpio_2gpio_8h.html" title="G4 GPIO public API." alt="" coords="61,102,196,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="193,48,152,92,148,89,189,45"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="220,94,364,135"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="230,45,265,81,261,84,227,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,183,73,208"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="117,130,66,174,62,170,113,126"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="97,183,160,208"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="131,128,131,167,126,167,126,128"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="184,183,291,208"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="146,125,210,171,207,175,143,130"/>
+</map>

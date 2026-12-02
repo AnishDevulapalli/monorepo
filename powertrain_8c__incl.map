@@ -1,0 +1,19 @@
+<map id="firmware/source/main_module/powertrain/powertrain.c" name="firmware/source/main_module/powertrain/powertrain.c">
+<area shape="rect" id="Node000001" title="Powertrain implementation." alt="" coords="112,5,320,46"/>
+<area shape="rect" id="Node000002" href="$powertrain_8h.html" title="Powertrain implementation." alt="" coords="170,102,261,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="218,47,218,86,213,86,213,47"/>
+<area shape="rect" id="Node000006" href="$faults__common_8h.html" title="Event&#45;based FIDR system." alt="" coords="22,94,145,135"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="187,49,128,87,125,83,184,44"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="285,94,429,135"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="249,44,314,84,311,88,246,49"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="149,279,213,304"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="216,128,189,264,184,263,211,127"/>
+<area shape="rect" id="Node000004" href="$common_2amk_2amk_8h.html" title="Modernized AMK driver." alt="" coords="242,190,328,216"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="227,126,268,176,264,180,223,129"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="272,218,209,271,205,267,269,214"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="237,271,381,312"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="291,216,302,256,297,257,286,217"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="57,137,35,156,17,177,8,200,9,211,14,222,38,247,69,265,103,276,134,283,133,289,101,282,67,270,35,251,10,225,4,212,3,199,13,174,32,152,53,133"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="24,183,168,223"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="89,135,94,167,88,168,84,136"/>
+</map>

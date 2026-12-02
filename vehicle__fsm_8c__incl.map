@@ -1,0 +1,34 @@
+<map id="firmware/source/main_module/vehicle_fsm/vehicle_fsm.c" name="firmware/source/main_module/vehicle_fsm/vehicle_fsm.c">
+<area shape="rect" id="Node000001" title="Master vehicle state machine implementation." alt="" coords="399,5,628,46"/>
+<area shape="rect" id="Node000002" href="$vehicle__fsm_8h.html" title="Master vehicle state machine implementation." alt="" coords="5,102,107,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="399,45,264,67,119,97,108,99,107,94,118,91,263,62,398,40"/>
+<area shape="rect" id="Node000004" href="$faults__common_8h.html" title="Event&#45;based FIDR system." alt="" coords="130,94,254,135"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="441,49,269,95,268,90,439,44"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="277,94,422,135"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="477,49,401,89,399,84,475,44"/>
+<area shape="rect" id="Node000007" href="$phal__G4_2gpio_2gpio_8h.html" title="G4 GPIO public API." alt="" coords="446,102,581,127"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="516,47,516,86,511,86,511,47"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="605,102,664,127"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="542,44,607,90,604,94,539,49"/>
+<area shape="rect" id="Node000011" href="$powertrain_8h.html" title="Powertrain implementation." alt="" coords="680,190,771,216"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="594,44,638,64,678,92,694,111,706,133,722,174,717,176,701,135,689,114,674,96,635,68,592,49"/>
+<area shape="rect" id="Node000014" href="$torque__controller_8h.html" title="Vehicle torque request calculation." alt="" coords="739,102,866,127"/>
+<area shape="poly" id="edge17_Node000001_Node000014" title=" " alt="" coords="580,44,749,94,747,99,579,49"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="54,183,199,223"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="68,126,104,169,100,173,64,129"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="179,137,153,172,148,169,175,134"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="444,352,508,378"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="216,133,453,340,449,344,213,137"/>
+<area shape="poly" id="edge9_Node000007_Node000005" title=" " alt="" coords="496,130,468,153,456,167,446,184,440,204,438,224,441,266,452,306,465,338,460,340,447,307,436,267,433,224,435,202,442,182,452,164,465,149,492,126"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="456,190,523,216"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="513,128,499,176,494,175,507,127"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="548,190,655,216"/>
+<area shape="poly" id="edge10_Node000007_Node000009" title=" " alt="" coords="527,126,580,177,577,181,524,130"/>
+<area shape="poly" id="edge13_Node000011_Node000005" title=" " alt="" coords="704,219,608,274,506,345,502,341,605,269,701,214"/>
+<area shape="rect" id="Node000012" href="$common_2amk_2amk_8h.html" title="Modernized AMK driver." alt="" coords="619,271,704,297"/>
+<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="718,218,683,261,679,257,714,215"/>
+<area shape="poly" id="edge16_Node000012_Node000005" title=" " alt="" coords="634,300,519,349,517,344,632,295"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="589,345,734,386"/>
+<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="664,297,664,330,659,330,659,297"/>
+<area shape="poly" id="edge18_Node000014_Node000011" title=" " alt="" coords="794,129,748,180,744,177,790,126"/>
+</map>

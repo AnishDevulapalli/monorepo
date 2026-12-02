@@ -1,0 +1,35 @@
+<map id="firmware/source/pdu/power/switch.c" name="firmware/source/pdu/power/switch.c">
+<area shape="rect" id="Node000001" title="switch mappings and control code" alt="" coords="331,5,470,46"/>
+<area shape="rect" id="Node000002" href="$switch_8h.html" title="switch mappings and control code" alt="" coords="224,94,294,120"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="366,49,295,88,293,84,364,44"/>
+<area shape="rect" id="Node000003" href="$phal__G4_2gpio_2gpio_8h.html" title="G4 GPIO public API." alt="" coords="27,175,163,201"/>
+<area shape="poly" id="edge8_Node000001_Node000003" title=" " alt="" coords="331,48,273,69,214,96,162,131,120,167,116,163,159,127,211,92,271,64,330,43"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="371,94,430,120"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="403,46,403,78,398,78,398,46"/>
+<area shape="rect" id="Node000009" href="$rtos_8h.html" title="Wrapper macros for FreeRTOS constructs (tasks, queues, semaphores) to simplify static memory allocati..." alt="" coords="507,94,587,120"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="438,44,513,84,510,89,436,49"/>
+<area shape="rect" id="Node000016" href="$countof_8h.html" title="macro&#45;based countof implementation" alt="" coords="610,94,713,120"/>
+<area shape="poly" id="edge17_Node000001_Node000016" title=" " alt="" coords="466,44,608,86,606,92,465,49"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="235,123,135,171,133,166,233,118"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="187,168,331,208"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="262,120,262,152,256,152,256,120"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,256,73,282"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="89,203,59,245,54,242,84,200"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="282,256,345,282"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="130,199,268,249,266,254,128,204"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="97,256,205,282"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="106,200,136,242,131,245,101,203"/>
+<area shape="poly" id="edge16_Node000009_Node000005" title=" " alt="" coords="508,120,452,139,423,153,395,170,358,207,330,245,326,242,354,203,392,166,420,148,450,134,506,115"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="406,175,499,201"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="534,122,480,167,477,163,531,118"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="523,175,571,201"/>
+<area shape="poly" id="edge11_Node000009_Node000011" title=" " alt="" coords="550,120,550,159,544,159,544,120"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="595,175,662,201"/>
+<area shape="poly" id="edge12_Node000009_Node000012" title=" " alt="" coords="561,118,607,162,603,166,558,122"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="686,175,760,201"/>
+<area shape="poly" id="edge13_Node000009_Node000013" title=" " alt="" coords="575,118,683,166,681,171,573,123"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="784,175,840,201"/>
+<area shape="poly" id="edge14_Node000009_Node000014" title=" " alt="" coords="588,115,688,141,773,165,776,166,774,171,771,170,687,146,586,120"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="864,175,931,201"/>
+<area shape="poly" id="edge15_Node000009_Node000015" title=" " alt="" coords="588,115,599,117,727,137,783,147,853,165,859,167,857,172,852,170,782,152,726,143,599,122,587,120"/>
+</map>

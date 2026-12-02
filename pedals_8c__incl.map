@@ -1,0 +1,23 @@
+<map id="firmware/source/dashboard/pedals/pedals.c" name="firmware/source/dashboard/pedals/pedals.c">
+<area shape="rect" id="Node000001" title="Pedal processing logic." alt="" coords="306,5,484,46"/>
+<area shape="rect" id="Node000002" href="$pedals_8h.html" title=" " alt="" coords="115,102,184,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="334,49,197,97,193,98,191,93,195,91,333,44"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,183,150,223"/>
+<area shape="poly" id="edge7_Node000001_Node000004" title=" " alt="" coords="306,40,187,61,137,77,105,96,93,111,86,129,79,167,74,166,81,128,89,109,101,92,135,72,186,56,305,34"/>
+<area shape="rect" id="Node000005" href="$faults__common_8h.html" title="Event&#45;based FIDR system." alt="" coords="208,94,331,135"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="368,49,312,87,308,83,365,44"/>
+<area shape="rect" id="Node000007" href="$abs_8h.html" title="Absolute value functions utility header." alt="" coords="355,102,435,127"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="398,47,398,86,392,86,392,47"/>
+<area shape="rect" id="Node000008" href="$clamp_8h.html" title="Utility header to clamp a value to a bounded range." alt="" coords="460,102,554,127"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="422,44,481,90,478,94,419,49"/>
+<area shape="rect" id="Node000009" href="$rescale_8h.html" title="Utility header to linearly map values from one range to another." alt="" coords="578,102,679,127"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="449,44,582,93,580,98,447,49"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="702,102,762,127"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="484,39,585,61,692,91,695,93,693,98,690,97,583,66,483,45"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="174,190,237,216"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="160,126,192,176,187,178,155,129"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="142,129,105,173,101,169,137,126"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="257,137,225,179,221,176,253,134"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="261,183,406,223"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="286,134,312,169,308,172,282,137"/>
+</map>

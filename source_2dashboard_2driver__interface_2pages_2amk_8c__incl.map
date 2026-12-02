@@ -1,0 +1,19 @@
+<map id="firmware/source/dashboard/driver_interface/pages/amk.c" name="firmware/source/dashboard/driver_interface/pages/amk.c">
+<area shape="rect" id="Node000001" title="AMK page implementation." alt="" coords="139,5,331,46"/>
+<area shape="rect" id="Node000002" href="$source_2dashboard_2driver__interface_2pages_2amk_8h.html" title="AMK page implementation." alt="" coords="5,102,62,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="187,49,75,96,73,97,71,92,72,92,185,44"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="85,94,230,135"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="219,48,187,84,183,80,215,45"/>
+<area shape="rect" id="Node000004" href="$nextion_8h.html" title="Nextion display driver interface." alt="" coords="254,102,371,127"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="254,45,293,88,289,92,250,48"/>
+<area shape="rect" id="Node000008" href="$colors_8h.html" title="Color definitions for LCD display." alt="" coords="375,183,441,208"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="312,44,351,64,385,92,396,110,404,129,410,167,405,168,398,131,391,112,381,96,348,68,310,49"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="316,256,380,282"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="318,127,344,241,339,242,312,128"/>
+<area shape="rect" id="Node000006" href="$strbuf_8h.html" title="Fixed&#45;size string builder. Useful for building large CMD strings before transmission." alt="" coords="236,183,300,208"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="308,129,285,170,280,168,303,126"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="284,207,325,244,322,248,280,211"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="225,256,292,282"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="269,209,265,241,260,241,264,208"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="400,210,370,246,366,243,396,207"/>
+</map>

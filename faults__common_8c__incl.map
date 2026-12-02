@@ -1,0 +1,13 @@
+<map id="firmware/common/fault_library/source/faults_common.c" name="firmware/common/fault_library/source/faults_common.c">
+<area shape="rect" id="Node000001" title="Event&#45;based FIDR system." alt="" coords="182,5,335,61"/>
+<area shape="rect" id="Node000002" href="$faults__common_8h.html" title="Event&#45;based FIDR system." alt="" coords="39,109,163,150"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="214,64,148,103,146,98,211,59"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="186,109,330,150"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="261,62,261,94,256,94,256,62"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="355,109,503,150"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="309,59,382,99,379,104,306,64"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,205,69,231"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="89,152,57,194,53,191,84,149"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="93,198,237,238"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="118,149,144,184,139,187,113,152"/>
+</map>

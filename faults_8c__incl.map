@@ -1,0 +1,19 @@
+<map id="firmware/source/dashboard/driver_interface/pages/faults.c" name="firmware/source/dashboard/driver_interface/pages/faults.c">
+<area shape="rect" id="Node000001" title="Faults page implementation." alt="" coords="156,5,334,61"/>
+<area shape="rect" id="Node000002" href="$faults_8h.html" title="Faults page implementation." alt="" coords="5,116,69,142"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="186,64,79,112,77,107,184,59"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="92,109,240,150"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="224,63,194,99,190,95,220,60"/>
+<area shape="rect" id="Node000004" href="$nextion_8h.html" title="Nextion display driver interface." alt="" coords="265,116,382,142"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="270,60,306,103,302,107,266,63"/>
+<area shape="rect" id="Node000008" href="$colors_8h.html" title="Color definitions for LCD display." alt="" coords="386,198,453,223"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="331,59,366,80,396,107,407,125,415,145,422,182,416,183,410,146,403,127,392,111,363,84,328,64"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="328,271,391,297"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="329,142,356,256,351,257,324,143"/>
+<area shape="rect" id="Node000006" href="$strbuf_8h.html" title="Fixed&#45;size string builder. Useful for building large CMD strings before transmission." alt="" coords="248,198,312,223"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="319,144,296,185,291,183,315,141"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="295,222,337,259,333,263,291,226"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="237,271,304,297"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="281,224,277,256,271,256,275,223"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="412,225,382,261,377,258,408,222"/>
+</map>

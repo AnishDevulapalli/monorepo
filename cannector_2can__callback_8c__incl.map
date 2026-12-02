@@ -1,0 +1,39 @@
+<map id="firmware/source/cannector/can_callback.c" name="firmware/source/cannector/can_callback.c">
+<area shape="rect" id="Node000001" title="CAN callback implementation." alt="" coords="353,5,527,46"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="18,102,81,127"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="353,41,229,63,94,97,89,98,88,93,93,91,228,58,352,36"/>
+<area shape="rect" id="Node000003" href="$activity__leds_8h.html" title=" " alt="" coords="106,102,209,127"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="376,49,212,99,211,94,375,44"/>
+<area shape="rect" id="Node000004" href="$rtos_8h.html" title="Wrapper macros for FreeRTOS constructs (tasks, queues, semaphores) to simplify static memory allocati..." alt="" coords="235,190,314,216"/>
+<area shape="poly" id="edge16_Node000001_Node000004" title=" " alt="" coords="354,44,309,63,290,78,274,95,266,114,263,135,269,175,263,176,258,135,261,113,270,93,286,74,306,59,351,39"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="284,94,428,135"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="423,48,388,84,384,81,419,45"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="452,94,596,135"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="461,45,496,81,492,84,457,48"/>
+<area shape="rect" id="Node000014" href="$fdcan_8h.html" title="G4 FDCAN public API implementation." alt="" coords="703,102,854,127"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="518,44,717,95,716,100,517,49"/>
+<area shape="rect" id="Node000016" href="$timestamped__frame_8h.html" title="Definition for timestamped CAN frames." alt="" coords="838,183,1053,223"/>
+<area shape="poly" id="edge17_Node000001_Node000016" title=" " alt="" coords="528,30,619,39,717,51,806,69,842,80,868,92,889,108,906,127,932,167,928,170,902,130,885,112,865,96,840,85,805,74,716,57,618,44,527,36"/>
+<area shape="rect" id="Node000017" href="$cannector_2main_8h.html" title="&quot;CANnector&quot; node source code" alt="" coords="620,102,679,127"/>
+<area shape="poly" id="edge19_Node000001_Node000017" title=" " alt="" coords="492,44,609,92,611,92,609,97,607,96,490,49"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="175,125,247,178,244,183,172,130"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,271,99,297"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="241,219,101,268,100,263,239,214"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="122,271,171,297"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="257,219,181,265,178,261,254,214"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="195,271,261,297"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="270,218,245,259,241,256,265,215"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="286,271,360,297"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="284,215,310,257,305,259,280,218"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="384,271,440,297"/>
+<area shape="poly" id="edge8_Node000004_Node000009" title=" " alt="" coords="297,214,379,261,376,266,294,219"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="464,271,531,297"/>
+<area shape="poly" id="edge9_Node000004_Node000010" title=" " alt="" coords="310,214,450,263,448,268,308,219"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="638,271,701,297"/>
+<area shape="poly" id="edge10_Node000004_Node000011" title=" " alt="" coords="315,210,623,271,622,276,314,215"/>
+<area shape="poly" id="edge14_Node000014_Node000011" title=" " alt="" coords="758,130,726,153,697,184,681,220,674,256,669,255,676,219,692,181,722,149,755,126"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="706,190,814,216"/>
+<area shape="poly" id="edge15_Node000014_Node000015" title=" " alt="" coords="779,128,768,176,763,174,773,127"/>
+<area shape="poly" id="edge18_Node000016_Node000011" title=" " alt="" coords="877,227,717,272,715,267,876,221"/>
+<area shape="poly" id="edge20_Node000017_Node000004" title=" " alt="" coords="627,130,609,137,534,158,459,175,331,197,330,192,458,170,533,153,607,132,625,125"/>
+</map>

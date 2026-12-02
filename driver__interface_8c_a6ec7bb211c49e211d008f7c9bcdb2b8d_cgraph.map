@@ -1,0 +1,58 @@
+<map id="action_dispatcher" name="action_dispatcher">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,205,129,231"/>
+<area shape="rect" id="Node000002" href="$lcd_8c.html#a685b031373d6540844434c69377f10d2" title="Advances to the next selectable page." alt="" coords="190,107,290,132"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,203,124,173,175,141,185,136,188,141,178,146,127,177,87,207"/>
+<area shape="rect" id="Node000003" href="$lcd_8c.html#aa13fa254ddd44573fd2a83874763cae8" title="Updates LCD display page." alt="" coords="390,44,480,70"/>
+<area shape="poly" id="edge17_Node000001_Node000003" title=" " alt="" coords="73,203,111,148,141,117,175,92,225,71,278,59,329,53,374,51,374,57,329,58,278,64,227,76,178,96,144,121,115,151,78,206"/>
+<area shape="rect" id="Node000007" href="$lcd_8c.html#ab328996325a24df855157cc23430de3d" title="Moves to the previous selectable page." alt="" coords="201,5,280,31"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="72,203,109,132,139,88,175,48,191,37,194,41,178,52,143,91,113,135,76,206"/>
+<area shape="rect" id="Node000008" href="$lap__timer_8c.html#a7220f3edbfb4c8e5b3956ab663092676" title=" " alt="" coords="177,255,304,280"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="116,229,179,247,177,252,114,234"/>
+<area shape="rect" id="Node000013" href="$lcd_8c.html#a486267210dfc8118e23e6b1bc6090286" title=" " alt="" coords="197,304,284,330"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="87,230,127,259,178,290,188,295,185,300,175,295,124,264,84,234"/>
+<area shape="rect" id="Node000014" href="$lcd_8c.html#a75e03afeaf9e13a6399279ed36c0c59f" title=" " alt="" coords="205,353,276,379"/>
+<area shape="poly" id="edge15_Node000001_Node000014" title=" " alt="" coords="79,230,118,283,146,313,178,340,192,348,189,353,175,344,143,317,114,286,75,233"/>
+<area shape="rect" id="Node000015" href="$lcd_8c.html#ac609e22e16c9e8ab1b73acd57e5b7664" title=" " alt="" coords="199,403,282,428"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="76,230,89,262,111,305,141,350,178,389,187,395,184,400,175,394,137,353,106,308,84,265,71,233"/>
+<area shape="rect" id="Node000016" href="$vcu_8c.html#aad23511a3a78342b43962d7c16820964" title=" " alt="" coords="179,156,302,182"/>
+<area shape="poly" id="edge18_Node000001_Node000016" title=" " alt="" coords="114,202,177,184,179,189,116,207"/>
+<area shape="rect" id="Node000022" href="$vcu_8c.html#a151705cf194320d602ae7dc3e2e25a8e" title=" " alt="" coords="178,205,303,231"/>
+<area shape="poly" id="edge30_Node000001_Node000022" title=" " alt="" coords="129,216,162,216,162,221,129,221"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="282,104,378,72,379,77,284,109"/>
+<area shape="rect" id="Node000004" href="$nextion_8c.html#ac5753abcb75fb40221a51bcdec98bbd4" title="Sets the current page on the Nextion display." alt="" coords="593,20,697,46"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="481,49,577,38,578,43,481,54"/>
+<area shape="rect" id="Node000005" href="$strbuf_8c.html#a15380dc153a462b38a9b54f274c9c3b5" title="Appends raw data to the buffer. If the data exceeds the buffer size, no data is appended." alt="" coords="772,69,875,95"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="695,44,760,62,759,67,694,49"/>
+<area shape="rect" id="Node000006" href="$strbuf_8c.html#a52ce36e86451c208f1846411e1f67dcf" title="Appends formatted data to the buffer using printf&#45;style formatting. !" alt="" coords="778,119,868,144"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="698,42,725,55,741,67,750,80,759,92,773,105,778,109,775,113,770,110,755,96,746,83,737,71,722,59,696,47"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="281,23,375,42,374,48,280,29"/>
+<area shape="rect" id="Node000009" href="$geodetic_8h.html#affa8f558945f2f15b6ff146fcd86235f" title="Build a coordinate from latitude and longitude already in degrees." alt="" coords="571,271,719,296"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="305,267,555,277,555,283,304,273"/>
+<area shape="rect" id="Node000010" href="$faults__common_8h.html#a22ea5f8bc7464c7728f4f9d67a9417cf" title=" " alt="" coords="402,371,468,396"/>
+<area shape="poly" id="edge10_Node000008_Node000010" title=" " alt="" coords="288,279,306,289,322,307,330,325,338,341,354,357,388,373,386,378,350,362,334,345,325,327,317,310,302,294,285,283"/>
+<area shape="rect" id="Node000011" href="$lap__timer_8c.html#a922bb1fc5c4fe5ec8f82bc735890ee69" title=" " alt="" coords="358,321,512,347"/>
+<area shape="poly" id="edge11_Node000008_Node000011" title=" " alt="" coords="281,278,381,313,380,318,280,284"/>
+<area shape="poly" id="edge12_Node000011_Node000009" title=" " alt="" coords="491,318,574,298,575,303,492,323"/>
+<area shape="rect" id="Node000012" href="$geodetic_8h.html#a4a8aae9e5800f848ecbf3e08df43c0bd" title="Project a coordinate onto a local east&#45;north plane about an origin." alt="" coords="584,321,706,347"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="512,332,568,332,568,337,512,337"/>
+<area shape="rect" id="Node000017" href="$vcu_8c.html#a9ed43192c6ad8509d1fdfcf32ab26a4c" title=" " alt="" coords="366,107,504,132"/>
+<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="294,153,366,134,367,139,295,158"/>
+<area shape="rect" id="Node000021" href="$vcu_8c.html#a6caabd0f1b9de183fbb9454dd432bbc7" title=" " alt="" coords="352,156,518,182"/>
+<area shape="poly" id="edge29_Node000016_Node000021" title=" " alt="" coords="302,166,336,166,336,172,302,172"/>
+<area shape="rect" id="Node000018" href="$nextion_8c.html#ab2a89fd8e292338a6e570a41a698ad3a" title="Sets the text of a Nextion display object." alt="" coords="596,69,694,95"/>
+<area shape="poly" id="edge20_Node000017_Node000018" title=" " alt="" coords="504,105,580,91,581,96,505,110"/>
+<area shape="rect" id="Node000019" href="$nextion_8c.html#a8af8629d8160abf996231ff267e43564" title="Sets the text of a Nextion display object using printf&#45;style formatting." alt="" coords="566,119,724,144"/>
+<area shape="poly" id="edge23_Node000017_Node000019" title=" " alt="" coords="505,121,551,123,551,129,505,126"/>
+<area shape="rect" id="Node000020" href="$nextion_8c.html#ac7e3e9fc4674d17281069e97b8a5384d" title="Sets a value to a specified object on the Nextion display." alt="" coords="592,168,698,194"/>
+<area shape="poly" id="edge26_Node000017_Node000020" title=" " alt="" coords="483,130,519,141,585,161,584,166,518,146,482,135"/>
+<area shape="poly" id="edge21_Node000018_Node000005" title=" " alt="" coords="695,80,756,80,756,85,695,85"/>
+<area shape="poly" id="edge22_Node000018_Node000006" title=" " alt="" coords="695,93,764,112,763,118,694,98"/>
+<area shape="poly" id="edge24_Node000019_Node000005" title=" " alt="" coords="694,115,759,97,760,102,695,121"/>
+<area shape="poly" id="edge25_Node000019_Node000006" title=" " alt="" coords="724,129,762,129,762,134,724,134"/>
+<area shape="poly" id="edge27_Node000020_Node000005" title=" " alt="" coords="698,166,722,155,737,143,746,131,755,118,770,104,775,101,778,105,773,108,759,121,750,134,741,146,725,159,700,171"/>
+<area shape="poly" id="edge28_Node000020_Node000006" title=" " alt="" coords="694,165,763,145,764,151,695,170"/>
+<area shape="poly" id="edge32_Node000022_Node000017" title=" " alt="" coords="283,203,302,192,317,179,326,167,335,154,351,141,359,137,362,141,353,146,339,158,330,170,321,183,306,196,285,207"/>
+<area shape="poly" id="edge33_Node000022_Node000021" title=" " alt="" coords="294,202,366,184,367,189,295,207"/>
+<area shape="rect" id="Node000023" href="$vcu_8c.html#aee9c1d376f08e7b4159c70ada5b8c4ab" title=" " alt="" coords="368,206,502,246"/>
+<area shape="poly" id="edge31_Node000022_Node000023" title=" " alt="" coords="304,218,353,220,353,225,303,223"/>
+</map>

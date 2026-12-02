@@ -1,0 +1,27 @@
+var daq_2main_8c =
+[
+    [ "BLINK_PERIOD_MS", "daq_2main_8c.html#a8cfc4352ae90bdf0d97b6f3599f73acc", null ],
+    [ "TargetCoreClockrateHz", "daq_2main_8c.html#a041cbdf351ae1da6f864d0d249c93008", null ],
+    [ "configure_interrupts", "daq_2main_8c.html#aabdbaa50d97bdb9d077e752af668866d", null ],
+    [ "DEFINE_HEARTBEAT_TASK", "daq_2main_8c.html#a845eaf447179a8baf75c69794c49856d", null ],
+    [ "DEFINE_WATCHDOG_TASK", "daq_2main_8c.html#a11a067a3a0541dc1ed61e5c9bb7591b5", null ],
+    [ "EXTI1_IRQHandler", "daq_2main_8c.html#a7e9055d1f4a14ef6eb3990a77efc8983", null ],
+    [ "HardFault_Handler", "daq_2main_8c.html#a2af56a8bf3197b2f06cac4c0b84ffc3e", null ],
+    [ "main", "daq_2main_8c.html#ae66f6b31b5ad750f1fe042a706a4e3d4", null ],
+    [ "power_loss_callback", "daq_2main_8c.html#aee75e971579a3bde03234c6ab1fdf840", null ],
+    [ "RTOS_DEFINE_MUTEX", "daq_2main_8c.html#aa3ab283e51e39c9f6a057d9e5e1f67f1", null ],
+    [ "RTOS_DEFINE_TASK", "daq_2main_8c.html#af78f5aa063c0e494dfd902c19e328eca", null ],
+    [ "RTOS_DEFINE_TASK", "daq_2main_8c.html#af804c4dd6cea32b842f3c2c1f2631ebd", null ],
+    [ "RTOS_DEFINE_TASK", "daq_2main_8c.html#aca7821edf8b297b8d6713bd1c2031873", null ],
+    [ "shutdown", "daq_2main_8c.html#a1c9d5e29ad8899afe0c34571ddee18f9", null ],
+    [ "AHBClockRateHz", "daq_2main_8c.html#a2c40deeaa6aeb002bafb0bc892484e0c", null ],
+    [ "APB1ClockRateHz", "daq_2main_8c.html#ae3f547c0ac514dd12e5bab27a6b60bec", null ],
+    [ "APB2ClockRateHz", "daq_2main_8c.html#afdc1120bbc54485ac4c735d8f9756743", null ],
+    [ "clock_config", "daq_2main_8c.html#a2e372d6fcb26e99141502c56d908f788", null ],
+    [ "eth_spi_config", "daq_2main_8c.html#a9a42a1a6599015412816e4954c32f1bb", null ],
+    [ "gpio_config", "daq_2main_8c.html#a60563c6df24a123ae18e090bca85f555", null ],
+    [ "PLLClockRateHz", "daq_2main_8c.html#aac132aa42c20a1d3744db9df04f31c54", null ],
+    [ "sd_task_handle", "daq_2main_8c.html#ad54952590a1a2fba895bd31fb775ee09", null ],
+    [ "spi_rx_dma_config", "daq_2main_8c.html#a048ceaccc44b006a77f0c988ae1877ce", null ],
+    [ "spi_tx_dma_config", "daq_2main_8c.html#ac9d88a12a20b964301d43f839eee3f94", null ]
+];

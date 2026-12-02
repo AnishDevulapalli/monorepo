@@ -1,0 +1,26 @@
+<map id="firmware/common/phal_G4/fdcan/fdcan.h" name="firmware/common/phal_G4/fdcan/fdcan.h">
+<area shape="rect" id="Node000001" title="G4 FDCAN public API implementation." alt="" coords="713,5,866,46"/>
+<area shape="rect" id="Node000002" href="$can__common_8h.html" title="Common functions and data structures used in every node in the CAN library." alt="" coords="180,94,334,135"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="698,42,534,66,347,97,335,99,334,94,346,91,533,60,697,37"/>
+<area shape="rect" id="Node000006" href="$fdcan_8c.html" title="G4 FDCAN public API implementation." alt="" coords="358,94,511,135"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="699,52,512,97,510,92,697,47"/>
+<area shape="rect" id="Node000007" href="$fdcan__priv_8c.html" title="G4 FDCAN private/register level implementation." alt="" coords="534,94,690,135"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="737,55,653,96,651,91,734,51"/>
+<area shape="rect" id="Node000008" href="$bootloader_8c.html" title=" " alt="" coords="701,190,878,231"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="770,60,756,95,753,114,756,134,766,163,779,189,775,191,761,165,751,135,748,114,751,93,765,58"/>
+<area shape="rect" id="Node000009" href="$node__defs_8h.html" title=" " alt="" coords="765,94,942,135"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="815,57,841,92,837,95,811,60"/>
+<area shape="rect" id="Node000010" href="$cannector_2can__callback_8c.html" title="CAN callback implementation." alt="" coords="966,94,1140,135"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="864,49,994,91,992,96,862,54"/>
+<area shape="rect" id="Node000011" href="$cannector_2main_8c.html" title="&quot;CANnector&quot; node source code" alt="" coords="1165,94,1339,135"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="881,41,1152,91,1165,94,1164,99,1152,97,880,46"/>
+<area shape="rect" id="Node000012" href="$usb__device_8c.html" title="Periodic CAN&lt;&#45;&gt;USB forwarding." alt="" coords="1364,94,1538,135"/>
+<area shape="poly" id="edge12_Node000001_Node000012" title=" " alt="" coords="881,33,1096,57,1351,91,1363,93,1363,99,1350,97,1095,62,881,39"/>
+<area shape="rect" id="Node000003" href="$can__init_8c.html" title="CAN library initialization, IRQ setup, and filter setup." alt="" coords="5,183,155,238"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="208,145,132,185,130,180,206,140"/>
+<area shape="rect" id="Node000004" href="$can__rx_8c.html" title="Common CAN RX queue, task, and callback handling." alt="" coords="179,190,336,231"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="260,150,260,190,255,190,255,150"/>
+<area shape="rect" id="Node000005" href="$can__tx_8c.html" title="Common CAN TX queue, task, and callback handling." alt="" coords="360,190,517,231"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="310,140,402,187,399,192,307,145"/>
+<area shape="poly" id="edge9_Node000009_Node000008" title=" " alt="" coords="834,149,805,191,800,188,829,146"/>
+</map>

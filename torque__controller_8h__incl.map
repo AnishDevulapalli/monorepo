@@ -1,0 +1,12 @@
+<map id="firmware/source/main_module/torque_controller/torque_controller.h" name="firmware/source/main_module/torque_controller/torque_controller.h">
+<area shape="rect" id="Node000001" title="Vehicle torque request calculation." alt="" coords="5,5,176,61"/>
+<area shape="rect" id="Node000002" href="$powertrain_8h.html" title="Powertrain implementation." alt="" coords="45,109,136,135"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,61,93,93,88,93,88,61"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="19,264,82,290"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="90,136,60,249,55,248,85,134"/>
+<area shape="rect" id="Node000004" href="$common_2amk_2amk_8h.html" title="Modernized AMK driver." alt="" coords="88,183,173,208"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="99,134,119,168,114,170,95,136"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="120,211,75,255,72,251,116,207"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="106,256,251,297"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="140,207,161,242,156,244,136,210"/>
+</map>

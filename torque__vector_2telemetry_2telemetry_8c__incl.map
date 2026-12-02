@@ -1,0 +1,37 @@
+<map id="firmware/source/torque_vector/telemetry/telemetry.c" name="firmware/source/torque_vector/telemetry/telemetry.c">
+<area shape="rect" id="Node000001" title="TORQUE VECTOR telemetry task implementations." alt="" coords="331,5,520,46"/>
+<area shape="rect" id="Node000002" href="$torque__vector_2telemetry_2telemetry_8h.html" title="TORQUE VECTOR telemetry task implementations." alt="" coords="9,271,93,297"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="331,33,248,45,203,56,158,71,115,91,75,116,41,147,13,184,8,202,11,222,20,241,32,258,28,261,16,244,6,224,3,202,8,182,37,143,72,112,112,86,156,66,201,51,247,40,331,28"/>
+<area shape="rect" id="Node000004" href="$faults__common_8h.html" title="Event&#45;based FIDR system." alt="" coords="240,94,363,135"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="399,49,344,87,341,83,396,44"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="488,94,638,135"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="458,44,520,83,518,88,455,49"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="663,94,807,135"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="497,44,651,87,649,92,495,49"/>
+<area shape="rect" id="Node000008" href="$bootloader__common_8h.html" title=" " alt="" coords="24,183,169,223"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="348,49,289,69,230,96,174,134,128,174,125,169,171,130,227,92,287,64,347,44"/>
+<area shape="rect" id="Node000009" href="$clamp_8h.html" title="Utility header to clamp a value to a bounded range." alt="" coords="832,102,926,127"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="520,37,662,59,819,91,830,94,828,99,818,97,661,64,520,42"/>
+<area shape="rect" id="Node000010" href="$sensors_8h.html" title="TV Managed sensor header." alt="" coords="387,102,464,127"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="428,47,428,86,423,86,423,47"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="343,345,407,371"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,292,328,344,327,349,93,297"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="322,134,338,156,352,182,364,221,372,261,377,329,372,330,367,262,359,222,347,184,334,159,317,137"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="193,183,338,223"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="296,136,282,169,277,167,291,134"/>
+<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="133,222,341,335,338,339,131,226"/>
+<area shape="poly" id="edge12_Node000010_Node000003" title=" " alt="" coords="427,128,416,200,396,298,386,331,381,330,391,296,410,199,421,127"/>
+<area shape="rect" id="Node000011" href="$nav__pvt_8h.html" title="UBX NAV&#45;PVT message definition and decoder function." alt="" coords="463,190,575,216"/>
+<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="440,126,497,178,493,182,437,130"/>
+<area shape="rect" id="Node000015" href="$nav__relposned_8h.html" title="UBX NAV&#45;RELPOSNED message definition and decoder function." alt="" coords="599,190,748,216"/>
+<area shape="poly" id="edge18_Node000010_Node000015" title=" " alt="" coords="458,125,477,132,623,182,621,187,475,137,456,130"/>
+<area shape="rect" id="Node000012" href="$ubx__common_8h.html" title="UBX common definitions and utility functions." alt="" coords="574,271,682,297"/>
+<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="537,214,601,260,598,264,534,218"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="487,271,551,297"/>
+<area shape="poly" id="edge17_Node000011_Node000014" title=" " alt="" coords="522,216,522,255,516,255,516,216"/>
+<area shape="poly" id="edge15_Node000012_Node000003" title=" " alt="" coords="586,300,422,346,421,341,585,295"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="595,345,662,371"/>
+<area shape="poly" id="edge16_Node000012_Node000013" title=" " alt="" coords="631,297,631,329,626,329,626,297"/>
+<area shape="poly" id="edge19_Node000015_Node000012" title=" " alt="" coords="669,218,645,259,640,256,664,215"/>
+<area shape="poly" id="edge20_Node000015_Node000014" title=" " alt="" coords="651,219,557,266,555,262,648,214"/>
+</map>
